@@ -22,7 +22,7 @@ parameters:
             message: "#^Parameter \\#3 \\$data of static method WpOrg\\\\Requests\\\\Requests\\:\\:request\\(\\) expects array\\|null, array<string, string>\\|string given\\.$#"
             count: 1
             path: src/Psr/HttpClient.php
-        
+
         # parse_str() returns array<int|string, array<mixed>|string> which is compatible
         # with our array<string,string> return type for prepareRequestData()
         -
